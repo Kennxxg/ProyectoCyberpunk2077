@@ -1,0 +1,523 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Orbitron:wght@400..900&family=Zen+Dots&family=Electrolize&family=Turret+Road:wght@200;300;400;500;700;800&family=Iceland&display=swap');
+@font-face {
+  font-family: "Retimoa";
+  src: url("../fonts/Retimoa\ Straight.otf") format("truetype");
+}
+
+@font-face {
+  font-family: "Modern";
+  src: url("../fonts/MODERN\ WARFARE.otf") format("truetype");
+}
+
+@font-face {
+  font-family: "Glitch";
+  src: url("../fonts/Glitch\ inside.otf") format("truetype");
+}
+
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.2) 50%);
+    background-size: 100% 4px;
+    z-index: 0; 
+    pointer-events: none;
+}
+
+body {
+    margin: 0;
+    background: radial-gradient(circle at center, #2b0505 0%, #000000 85%);
+    background-attachment: fixed;
+    color: #000000;
+    font-family: 'Arial', sans-serif;
+    padding-top: 80px;
+    overflow-x: hidden;
+}
+
+header {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: rgba(0,0,0,0.8);
+    padding: 15px 50px;
+    z-index: 1000;
+    border-bottom: 2px solid #fff130;
+    box-sizing: border-box;
+}
+
+
+
+
+
+
+nav{
+    font-family: 'Orbitron', sans-serif;
+	max-width: 500px;
+	margin: 0 auto 0 400px;
+	font-size: 25px;
+	margin-top: 0px;
+}
+
+.navbar a {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+    color: #ffffff;
+    text-decoration: none;
+    transition: 0.30s;
+}
+
+.menu-vertical li a:hover {
+    color: #00D9FF;
+    text-shadow: 0 0 10px #00D9FF;
+}
+
+.menu-horizontal{
+	list-style: none;
+	display: flex;
+	justify-content: space-around;
+}
+.menu-horizontal > li > a{
+	display: block;
+	padding: 0px 10px;
+	color: rgb(255, 236, 67);
+	text-decoration: none;
+}
+.menu-vertical{
+	position: absolute;
+	display: none;
+	list-style: none;
+	width: 200px;
+	background-color: rgba(0, 0, 0, .5);
+}
+.menu-horizontal li:hover .menu-vertical{
+	display: block;
+}
+.menu-vertical li:hover{
+	background-color: rgba(0, 0, 0, 0.274);
+}
+
+.menu-horizontal > li:hover{
+    background-color: #FFC94A;
+}
+
+.menu-horizontal > li:hover > a {
+    color: #000000;
+    
+}
+
+.menu-vertical li a{
+	display: block;
+	color: white;
+	text-decoration: none;
+	padding: 15px 15px 15px 20px;
+}
+
+
+.contenedor img {
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+     position: relative;
+    top: 35px;  
+}
+
+.mask1 {
+  -webkit-mask-image: linear-gradient(black, transparent);
+  mask-image: linear-gradient(black, transparent);
+}
+
+
+.contenedor h1 {
+    font-family: 'Retimoa', sans-serif;
+    font-size: 55px;
+    color: #fff130;
+    text-align: center;
+    margin-left: 50px;
+    margin-bottom: 20px;
+    font-size: 3rem;
+}
+
+.contenedor p {
+    font-family: 'Electrolize', sans-serif;
+    font-size: 20px;
+    text-align: center;
+    max-width: 1100px;
+    color: #ffffff;
+    
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.contenedor h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 30px;
+    color: #cf2b2b;
+    text-align: center;
+    margin-left: 50px;
+    margin-bottom: 20px;
+    margin-top: 0px;
+}
+
+.imagenes{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.imagenes img{
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.contenedor2{
+    font-family: 'Zen Dots', cursive;
+    font-size: 55px;
+    color: #fff130;
+    text-align: center;
+    margin-left: 50px;
+    margin-bottom: 20px;
+    margin-top: 150px;
+}
+
+.contenedor2 h2{
+    font-family: 'Modern', sans-serif;
+    font-size: 60px;
+    color: #cf2b2b;
+    text-align: center;
+    
+    
+}
+
+.contenedor2 h3{
+    font-family: 'Glitch', sans-serif;
+    font-size: 30px;
+    color:#fff130;
+    text-align: center;
+    margin-left: 50px;
+    margin-bottom: 20px;
+    margin-top: 0px;
+}
+
+
+.contenedor2 p {
+    font-family: 'Electrolize', sans-serif;
+    font-size: 20px;
+    text-align: center;
+    max-width: 1400px;
+    color: #ffffff;
+    
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.contenedor2 img {
+    width: 700px;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    margin-top: auto;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+
+
+
+
+.reveal-data {
+    opacity: 0;
+    letter-spacing: 12px; 
+    filter: blur(12px);
+    transition: opacity 1s ease, letter-spacing 1.2s cubic-bezier(0.21, 1.02, 0.47, 0.98), filter 1s ease;
+}
+
+.reveal-data.active {
+    opacity: 1;
+    letter-spacing: normal;
+    filter: blur(0);
+}
+
+
+.contenedor3 {
+  position: relative;
+  margin-top: 100px;
+  margin-bottom: 100px;
+  
+}
+
+.textoencima {
+  position: absolute;
+  margin-left: 100px;
+  top: 50px;
+  left: 50px;
+  color: white;
+  z-index: 2;
+}
+
+
+.contenedor3 h4 {
+    font-family: 'Modern', sans-serif;
+    font-size: 60px;
+    color: #19E68C;
+    text-align: left;
+    margin-left: 400px;
+    margin-bottom: 0px;
+}
+
+.contenedor3 h5 {
+    font-family: 'Glitch', sans-serif;
+    font-size: 35px;
+    color: #fff130;
+    text-align: Left;
+    margin-left: 400px;
+    margin-top: 0;
+    
+}
+
+.contenedor3 p {
+    font-family: 'Electrolize', sans-serif;
+    font-size: 21px;
+    text-align: left;
+    max-width: 900px; 
+    color: #ffffff;
+    margin-left: 400px;
+    
+}
+
+.contenedor3 img {
+    width: 1000px;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    left: 0;
+  }
+
+
+
+
+  .contenedor4 {
+    display: block; 
+    margin: 100px auto 0 auto; 
+    text-align: center;
+    max-width: 1200px;
+    padding: 0 20px;
+}
+
+.contenedor4 img {
+    width: 600px;
+    
+}
+
+.contenedor4 h6 {
+    font-family: 'Modern', sans-serif;
+    font-size: 50px;
+    color: #fff130;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+.contenedor4 p {
+    font-family: 'Electrolize', sans-serif;
+    font-size: 22px;
+    text-align: center;
+    max-width: 1200px;
+    color: #ffffff;
+    
+}
+
+.contenedor4 strong {
+    font-size: 25px;
+    color: #cf2b2b;
+    
+}
+
+
+
+  .mask2 {
+  width: 300px; 
+  -webkit-mask-image: linear-gradient(black, transparent);
+  mask-image: linear-gradient(to right, black, transparent);
+}
+
+.linea {
+  border: none;
+  height: 2px;
+  background: linear-gradient(90deg, #fff130, #cf2b2b);
+  box-shadow: 0 0 10px #fff130;
+  margin-top: 150px;
+  margin-bottom: 0px;
+}
+
+.linea2 {
+  border: none;
+  height: 2px;
+  background: linear-gradient(90deg, #cf2b2b, #fff130);
+  box-shadow: 0 0 10px #fff130;
+  margin-top: 150px;
+  margin-bottom: 0px;
+}
+
+
+
+
+
+.hkth-electric-y {
+  
+    font-family: 'Modern', sans-serif; 
+    font-size: clamp(40px, 8vw, 80px); 
+    letter-spacing: 6px;
+    color: #fff130; 
+    text-align: center;
+    text-transform: uppercase;
+    
+
+    text-shadow:
+        0 0 5px  #fff130,
+        0 0 30px #e8ff00;
+        
+    animation:
+        hkth-ey-in 1s cubic-bezier(.16,1,.3,1) both,
+        hkth-ey-buzz 0.15s steps(2) infinite;
+}
+
+
+@keyframes hkth-ey-in {
+    from { 
+        opacity: 0; 
+        transform: scale(1.1) translateY(-20px); 
+        filter: blur(10px);
+    }
+    to { 
+        opacity: 1; 
+        transform: scale(1) translateY(0); 
+        filter: blur(0);
+    }
+}
+
+
+@keyframes hkth-ey-buzz {
+    0%   { opacity: 1; }
+    50%  { opacity: 0.85; text-shadow: 0 0 10px #fff130, 0 0 40px #e8ff00; }
+    100% { opacity: 0.95; }
+}
+
+
+
+
+
+
+.footer{
+position: relative;
+background: #000000;
+padding: 30px 0;
+text-align: center;
+border-top: 2px solid #fff130;
+margin-top: 100px;
+}
+
+
+.footer-logos {
+  position: absolute;
+  right: 20px;
+  bottom: 15px;
+  display: flex;
+  gap: 20px;
+}
+
+.footer-logos img {
+  height: 80px;
+  width: auto;
+  margin-bottom: 130px;
+}
+
+.logo-nvidia {
+  height: 60px;
+}
+
+.logo-amd {
+  height: 45px;
+}
+
+.logo-mature {
+  height: 40px;
+}
+
+.footer-logo-empresa {
+position: absolute;
+left: 40px;
+bottom: 115px;
+}
+
+.footer-logo-empresa img {
+height: 100px;
+width: auto;
+}
+
+.footer-texto{
+color: #8f8870;
+font-size: 15px;
+}
+
+.redes{
+display: flex;
+justify-content: center;
+gap: 20px;
+margin-bottom: 20px;
+}
+
+.redes a{
+font-family: 'Electrolize', sans-serif;
+color: #fff130;
+text-decoration: none;
+transition: 0.3s;
+font-size: 20px;
+letter-spacing: 2px;
+}
+
+.redes a:hover{
+color: #00D9FF;
+text-shadow:
+0 0 5px #00D9FF,
+0 0 10px #00D9FF;
+}
+
+.frase{
+font-family: "Iceland", sans-serif;
+font-size: 25px;
+color: #00D9FF;
+letter-spacing: 3px;
+margin-top: 5px;
+}
+
+.footer-status {
+    margin-top: 30px; 
+    padding: 15px;
+    border-top: 1px solid rgba(255, 241, 48, 0.2);
+    font-family: 'Zekton', monospace;
+    font-size: 13px;
+    letter-spacing: 2px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    text-transform: uppercase;
+}
+
+.footer-status p {
+    margin: 0;
+    color: #706951;
+}
+
+
+

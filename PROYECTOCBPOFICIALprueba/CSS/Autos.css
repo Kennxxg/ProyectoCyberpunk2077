@@ -1,0 +1,351 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Orbitron:wght@400..900&family=Zen+Dots&family=Electrolize&family=Turret+Road:wght@200;300;400;500;700;800&family=Iceland&display=swap');
+
+@font-face {
+  font-family: "Retimoa";
+  src: url("../fonts/Retimoa\ Straight.otf") format("truetype");
+}
+
+@font-face {
+  font-family: "Nasalization";
+  src: url("../fonts/Nasalization\ Rg.otf") format("truetype");
+}
+
+
+body {
+    margin: 0;
+    background: radial-gradient(circle, #250c0c 0%, #000000 100%);
+    background-attachment: fixed;;
+    color: #000000;
+    font-family: 'Arial', sans-serif;
+    padding-top: 80px;
+    overflow-x: hidden;
+}
+
+header {
+    width: 100%;
+    position: fixed; 
+    top: 0;
+    left: 0;
+    background: rgba(0,0,0,0.8);
+    padding: 15px 50px;
+    z-index: 1000;
+    border-bottom: 2px solid #fff130;
+    box-sizing: border-box;
+}
+
+
+
+
+
+
+nav{
+    font-family: 'Orbitron', sans-serif;
+	max-width: 500px;
+	margin: 0 auto 0 400px;
+	font-size: 25px;
+	margin-top: 0px;
+}
+
+.navbar a {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+    color: #ffffff;
+    text-decoration: none;
+    transition: 0.30s;
+}
+
+.menu-vertical li a:hover {
+    color: #00D9FF;
+    text-shadow: 0 0 10px #00D9FF;
+}
+
+.menu-horizontal{
+	list-style: none;
+	display: flex;
+	justify-content: space-around;
+}
+.menu-horizontal > li > a{
+	display: block;
+	padding: 0px 10px;
+	color: rgb(255, 236, 67);
+	text-decoration: none;
+}
+.menu-vertical{
+	position: absolute;
+	display: none;
+	list-style: none;
+	width: 200px;
+	background-color: rgba(0, 0, 0, .5);
+}
+.menu-horizontal li:hover .menu-vertical{
+	display: block;
+}
+.menu-vertical li:hover{
+	background-color: rgba(0, 0, 0, 0.274);
+}
+
+.menu-horizontal > li:hover{
+    background-color: #FFC94A;
+}
+
+.menu-horizontal > li:hover > a {
+    color: #000000;
+    
+}
+
+.menu-vertical li a{
+	display: block;
+	color: white;
+	text-decoration: none;
+	padding: 15px 15px 15px 20px;
+}
+
+
+
+
+
+
+
+
+
+
+.contenedor {
+    display: block; 
+    text-align: center;
+    position: relative;
+    margin-top: 50px;
+    margin-bottom: 100px;
+
+}
+
+
+
+.contenedor h1 {
+    font-family: 'Nasalization', sans-serif;
+    font-size: 52px;
+    color: #fff130;
+    text-align: center;
+    margin-bottom: 0;
+    bottom: 0;
+}
+
+
+.contenedor p {
+    font-family: 'Electrolize', sans-serif;
+    font-size: 22px;
+    text-align: center;
+    max-width: 1500px; 
+    color: #ffffff;
+    
+}
+
+
+
+.contenedortabla {
+    position: relative;
+    z-index: 5;
+    padding: 60px 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.contenedortabla h3 {
+    font-family: 'Nasalization', sans-serif;
+    font-size: 50px;
+    color: #fff130;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+
+
+.tablaautos {
+    width: 95%; 
+    max-width: 1300px;
+    border-collapse: collapse; 
+    margin: 0 auto;
+    color: white;
+    font-family: 'Electrolize', sans-serif;
+}
+
+
+.tablaautos thead th {
+    font-family: 'Orbitron', sans-serif;
+    background-color: #fff130;
+    color: black;
+    padding: 25px; 
+    letter-spacing: 2px;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+}
+
+.tablaautos tbody tr {
+    background: rgba(0, 0, 0, 0.85);
+    transition: background 0.3s ease;
+    border-bottom: 1px solid rgba(255, 241, 48, 0.2);
+}
+
+.tablaautos tbody tr:hover {
+    background: rgba(25, 25, 25, 0.95);
+}
+
+.tablaautos td {
+    padding: 30px 20px;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    vertical-align: middle;
+}
+
+.tablaautos td:first-child {
+    font-family: 'Orbitron', sans-serif;
+    color: #fff130;
+    font-weight: bold;
+}
+
+.celdafoto img {
+    width: 200px; 
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    transition: transform 0.3s ease;
+}
+
+
+.tablaautos tr:hover .celdafoto img {
+    transform: scale(1.08);
+}
+
+
+
+
+.revelar {
+    opacity: 0;
+    filter: blur(5px);
+    transition: all 1s ease;
+}
+
+.revelar.izquierda {
+    transform: translateX(-100px);
+}
+
+.revelar.derecha {
+    transform: translateX(100px);
+}
+
+.revelar.activa {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateX(0);
+}
+
+
+
+
+
+
+
+.footer{
+position: relative;
+background: #000000;
+padding: 30px 0;
+text-align: center;
+border-top: 2px solid #fff130;
+margin-top: 100px;
+}
+
+
+.footer-logos {
+  position: absolute;
+  right: 20px;
+  bottom: 15px;
+  display: flex;
+  gap: 20px;
+}
+
+.footer-logos img {
+  height: 80px;
+  width: auto;
+  margin-bottom: 130px;
+}
+
+.logo-nvidia {
+  height: 60px;
+}
+
+.logo-amd {
+  height: 45px;
+}
+
+.logo-mature {
+  height: 40px;
+}
+
+.footer-logo-empresa {
+position: absolute;
+left: 40px;
+bottom: 115px;
+}
+
+.footer-logo-empresa img {
+height: 100px;
+width: auto;
+}
+
+.footer-texto{
+color: #8f8870;
+font-size: 15px;
+}
+
+.redes{
+display: flex;
+justify-content: center;
+gap: 20px;
+margin-bottom: 20px;
+}
+
+.redes a{
+font-family: 'Electrolize', sans-serif;
+color: #fff130;
+text-decoration: none;
+transition: 0.3s;
+font-size: 20px;
+letter-spacing: 2px;
+}
+
+.redes a:hover{
+color: #00D9FF;
+text-shadow:
+0 0 5px #00D9FF,
+0 0 10px #00D9FF;
+}
+
+.frase{
+font-family: "Iceland", sans-serif;
+font-size: 25px;
+color: #00D9FF;
+letter-spacing: 3px;
+margin-top: 5px;
+}
+
+.footer-status {
+    margin-top: 30px; 
+    padding: 15px;
+    border-top: 1px solid rgba(255, 241, 48, 0.2);
+    font-family: 'Zekton', monospace;
+    font-size: 13px;
+    letter-spacing: 2px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    text-transform: uppercase;
+}
+
+.footer-status p {
+    margin: 0;
+    color: #706951;
+}

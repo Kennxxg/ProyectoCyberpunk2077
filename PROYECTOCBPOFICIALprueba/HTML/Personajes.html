@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Personajes </title>
+    <link rel="stylesheet" href="../CSS/Personajes.css" />
+    <link rel="icon" type="favicon" href="../imagenes/faviconn.ico"/>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <ul class="menu-horizontal">
+            <li><a href="index.html">Index</a></li>
+
+            <li>
+                <a href="#">Juegos</a>
+                <ul class="menu-vertical">
+                    <li><a href="Cyberpunk2077.html">Cyberpunk 2077</a></li>
+                    <li><a href="PhantomLiberty.html">Phantom Liberty</a></li>
+                </ul>
+            </li>
+
+            <li><a href="Personajes.html">Personajes</a></li>
+
+            <li>
+                <a href="Mapa.html">Mapa</a>
+                <ul class="menu-vertical">
+                </ul>
+            </li>
+
+            <li>
+                <a href="#">Jugabilidad</a>
+                <ul class="menu-vertical">
+                    <li><a href="Cyberware.html">Cyberware</a></li>
+                    <li><a href="Armas.html">Armas</a></li>
+                    <li><a href="Autos.html">Autos</a></li>
+                </ul>
+            </li>
+
+            <li>
+                <a href="#">Anime</a>
+                <ul class="menu-vertical">
+                    <li><a href="Edgerunners.html">Edgerunners</a></li>
+                    <li><a href="Edgerunners2.html">Edgerunners 2</a></li>
+                </ul>
+            </li>
+
+            <li>
+                <a href="#">Contenido</a>
+                <ul class="menu-vertical">
+                    <li><a href="Mercancia.html">Mercancia</a></li>
+                    <li><a href="Musica.html">Musica</a></li>
+                    <li><a href="Galeria.html">Galeria</a></li>
+                    <li><a href="Noticias.html">Noticias</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<section class="seccion-personajes">
+    <div class="botones-caras">
+        <img src="../imagenes2/Vicon.png" class="cara-btn" onclick="cambiarPersonaje('info-v')">
+        <img src="../imagenes2/Johnnyicon.png" class="cara-btn" onclick="cambiarPersonaje('info-johnny')">
+        <img src="../imagenes2/Jackieicon.png" class="cara-btn" onclick="cambiarPersonaje('info-jackie')">
+        <img src="../imagenes2/Panamicon.png" class="cara-btn" onclick="cambiarPersonaje('info-panam')">
+        <img src="../imagenes2/Judyicon.png" class="cara-btn" onclick="cambiarPersonaje('info-judy')">
+
+    
+        
+        <img src="../imagenes2/Songbirdicon.png" class="cara-btn" onclick="cambiarPersonaje('info-songbird')">
+        <img src="../imagenes2/Reedicon.png" class="cara-btn" onclick="cambiarPersonaje('info-reed')">
+        <img src="../imagenes2/Myersicon.png" class="cara-btn" onclick="cambiarPersonaje('info-myers')">
+        <img src="../imagenes2/Hansenicon.png" class="cara-btn" onclick="cambiarPersonaje('info-hansen')">
+        <img src="../imagenes2/Adamicon.png" class="cara-btn" onclick="cambiarPersonaje('info-adam')">
+
+
+        <img src="../imagenes2/Davidicon.png" class="cara-btn" onclick="cambiarPersonaje('info-david')">
+        <img src="../imagenes2/Lucyicon.png" class="cara-btn" onclick="cambiarPersonaje('info-lucy')">
+        <img src="../imagenes2/Rebeccaicon.png" class="cara-btn" onclick="cambiarPersonaje('info-rebecca')">
+        <img src="../imagenes2/Maineicon.png" class="cara-btn" onclick="cambiarPersonaje('info-maine')">
+        <img src="../imagenes2/Faradaricon.png" class="cara-btn" onclick="cambiarPersonaje('info-faraday')">
+    </div>
+
+    <div id="contenedor-info">
+        
+        <div id="info-v" class="ficha-personaje">
+            <div class="ficha-layout">
+                <img src="../imagenes2/V.png" class="img-personaje">
+                <div class="texto-personaje">
+
+                    <span class="categoria">EXPEDIENTE: MERCENARIO</span>
+                    <h2>V (Vincent/Valerie)</h2>
+                    <p>V es el protagonista personalizable y mercenario de Cyberpunk 2077, cuyo nombre real puede ser Valerie o Vincent, dependiendo de la voz y género elegidos por el jugador. 
+                        Actúa en Night City durante 2077, involucrándose en eventos que desafían a las megacorporaciones, 
+                        a menudo influenciado por la personalidad de Johnny Silverhand tras un incidente crítico.</p>
+
+            <br>
+
+                    <ul class="stats">
+                        <li><strong>EDAD:</strong> 23 a 30 años</li>
+                        <li><strong>UBICACIÓN:</strong> Megaredificio H10</li>
+                        <li><strong>AFICIONALIDAD:</strong> Afterlife </li>
+                        <li><strong>ESPECIALIDAD:</strong> Cyberware variado</li>
+                        <li><strong>ESTADO:</strong> Portador del biochip </li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+        
+
+        <div id="info-johnny" class="ficha-personaje">
+            <div class="ficha-layout">
+                <img src="../imagenes2/Johnny.png" class="img-personaje">
+                <div class="texto-personaje">
+
+                    <span class="categoria">EXPEDIENTE: ROCKERO/TERRORISTA</span>
+                    <h2>JOHNNY SILVERHAND</h2>
+                    <p>Conocido como Johnny Silverhand, fue un roquero legendario muy influenciante en el amanecer del siglo XXI, conocido por ser el líder y cofundador de la banda Samurai. 
+                        Tan egocéntrico y carismático como fue, Silverhand definió el movimiento roquero por lo que es conocido hoy en día, dedicando su enfoque en contra del gobierno corrupto de los Estados Unidos 
+                        y las megacorporaciones.</p>
+
+                    <ul class="stats">
+                        <li><strong>EDAD:</strong> 34 años (Cuando murio en 2023)</li>
+                        <li><strong>NACIONALIDAD:</strong> Estadounidense</li>
+                        <li><strong>BANDA:</strong> Samurai</li>
+                        <li><strong>ESPECIALIDAD:</strong> Combate armado/ Influencia ideologica</li>
+                        <li><strong>ESTADO:</strong> Constructo digital</li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+
+
+        <div id="info-jackie" class="ficha-personaje">
+            <div class="ficha-layout">
+                <img src="../imagenes2/Jackie.png" class="img-personaje">
+                <div class="texto-personaje">
+
+                    <span class="categoria">EXPEDIENTE: MERCENARIO</span>
+                    <h2>JACKIE WELLES</h2>
+                    <p>Un merc desde Heywood, junto con V, su objetivo era convertirse en una leyenda en Ciudad nocturna. Se sabía que Jackie valoraba la amistad, la lealtad y la familia por encima de todo. 
+                        Soñaba con vivir una vida de lujo y mantener a su propia familia, un sueño que seguía siendo difícil de alcanzar para el mercenario impaciente y que finalmente nunca se materializaría.</p>
+
+                    <ul class="stats">
+                        <li><strong>EDAD:</strong> 30 años</li>
+                        <li><strong>NACIONALIDAD:</strong> Mexicano-estadounidense</li>
+                        <li><strong>UBICACIÓN:</strong> Heywood </li>
+                        <li><strong>AFICIONALIDAD:</strong> Valentinos (ex-miembro)</li>
+                        <li><strong>ESPECIALIDAD:</strong> Combate cuerpo a cuerpo</li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+
+
+        <div id="info-panam" class="ficha-personaje">
+            <div class="ficha-layout">
+                <img src="../imagenes2/Panam.webp" class="img-personaje">
+                <div class="texto-personaje">
+
+                    <span class="categoria">EXPEDIENTE: NOMADA/MERCENARIA</span>
+                    <h2>PANAM PALMER</h2>
+                    <p>Panam Palmer es una mercenaria nómada clave en Cyberpunk 2077, miembro adoptada de los Aldecaldos que opera en las Badlands cerca de Night City. 
+                        Se caracteriza por ser apasionada, leal, testaruda y experta en combate táctico, a menudo utilizando su rifle de precisión.
+                        A diferencia de muchos personajes, Panam apenas utiliza implantes cibernéticos, confiando en su habilidad natural.</p>
+
+                    <ul class="stats">
+                        <li><strong>EDAD:</strong> 26-28 años</li>
+                        <li><strong>NACIONALIDAD:</strong> Estadounidense</li>
+                        <li><strong>UBICACIÓN:</strong> Badlands </li>
+                        <li><strong>AFICIONALIDAD:</strong> Aldecaldos</li>
+                        <li><strong>ESPECIALIDAD:</strong> Combate vehicular</li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+
+
+        <div id="info-judy" class="ficha-personaje">
+            <div class="ficha-layout">
+                <img src="../imagenes2/Judy.png" class="img-personaje">
+                <div class="texto-personaje">
+
+                    <span class="categoria">EXPEDIENTE: TECNICA BRAINDANCE</span>
+                    <h2>JUDY ALVAREZ</h2>
+                    <p>Judy es una brillante innovadora en materia de braindance que redefine el vehículo cultural más importante de su sociedad. Como la técnica de braindance más destacada de Night City, 
+                        puso a prueba las técnicas de braindance establecidas, las mezcló y las condimentó con préstamos liberales de otros medios. 
+                        Sin embargo, ella no se contentaba con usar su talento simplemente para entretener. Así fue como se involucró con The Mox, 
+                        la difícil situación de las prostitutas que trabajaban en las casas de placer de Night City y, en última instancia, con V.</p>
+
+                    <ul class="stats">
+                        <li><strong>EDAD:</strong> 24 años</li>
+                        <li><strong>NACIONALIDAD:</strong> Estadounidense (Con origen latino)</li>
+                        <li><strong>UBICACIÓN:</strong> Watson </li>
+                        <li><strong>AFICIONALIDAD:</strong> Moxes </li>
+                        <li><strong>ESPECIALIDAD:</strong> Tecnologia neuronal </li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+
+
+        <div id="info-songbird" class="ficha-personaje">
+            <div class="ficha-layout">
+                <img src="../imagenes2/Songbird.png" class="img-personaje">
+                <div class="texto-personaje">
+
+                    <span class="categoria">EXPEDIENTE: NETRUNNER DE ALTO RIESGO</span>
+                    <h2>SONGBIRD (SO MI)</h2>
+                    <p>Es agente de la Agencia Federal de Inteligencia (FIA) y mano derecha de NUSA presidente Rosalind Myers. Su trabajo en la FIA le obligó a ir más allá del Blackwall, 
+                        una inteligencia artificial que sirve como firewall que separa las partes seguras de la Red de las partes peligrosas y no controladas de la Vieja Red. 
+                        Con el tiempo, esas inmersiones dañaron gravemente su cuerpo y su psique, dejándola al borde de la muerte. 
+                        Incapaz de retirarse de la FIA debido a la necesidad de servicios de Myers.</p>
+
+                    <ul class="stats">
+                        <li><strong>EDAD:</strong> 25-29 años</li>
+                        <li><strong>NACIONALIDAD:</strong> Estadounidense-Coreana</li>
+                        <li><strong>UBICACIÓN:</strong> Dogtown </li>
+                        <li><strong>AFICIONALIDAD:</strong> FIA (Agencia Federal de Inteligencia) </li>
+                        <li><strong>ESPECIALIDAD:</strong> Netrunning avanzado </li>
+                        <li><strong>ESTADO:</strong> Condicion medica critica</li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+
+
+        <div id="info-reed" class="ficha-personaje">
+            <div class="ficha-layout">
+                <img src="../imagenes2/Reed.png" class="img-personaje">
+                <div class="texto-personaje">
+
+                    <span class="categoria">EXPEDIENTE: AGENTE ENCUBIERTO</span>
+                    <h2>SOLOMON REED</h2>
+                    <p>Solomon Reed es un personaje principal en Cyberpunk 2077 Phantom Liberty. Es un agente durmiente de la FIA (Agencia Federal de Inteligencia de la NUSA), 
+                        descrito como un espía altamente capacitado, leal a la causa, metódico y a menudo atrapado por su propia culpa y sentido del deber. </p>
+
+                    <ul class="stats">
+                        <li><strong>EDAD:</strong> 40-50 años</li>
+                        <li><strong>NACIONALIDAD:</strong> Estadounidense</li>
+                        <li><strong>UBICACIÓN:</strong> Dogtown </li>
+                        <li><strong>AFICIONALIDAD:</strong> FIA/NUSA </li>
+                        <li><strong>ESPECIALIDAD:</strong> Operaciones encubiertas</li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+
+
+        <div id="info-myers" class="ficha-personaje">
+            <div class="ficha-layout">
+                <img src="../imagenes2/Myers.png" class="img-personaje">
+                <div class="texto-personaje">
+
+                    <span class="categoria">EXPEDIENTE: PRESIDENTA DE NUSA</span>
+                    <h2>ROSALIND MYERS</h2>
+                    <p>Rosalind Myers es la tercer y actual presidenta de la Nuevos Estados Unidos de América, el ex director ejecutivo de Militech, y un ex marino. 
+                        Myers, que actualmente cumple su tercer mandato, es la segunda mujer que se desempeña como presidenta en la corta historia de la NUSA, 
+                        continuando su evangelio de unificación</p>
+
+                    <ul class="stats">
+                        <li><strong>EDAD:</strong> 50-60 años</li>
+                        <li><strong>NACIONALIDAD:</strong> Estadounidense</li>
+                        <li><strong>UBICACIÓN:</strong> Washington/Operaciones en Dogtown </li>
+                        <li><strong>AFICIONALIDAD:</strong> NUSA (Nuevo Estados Unidos de America) </li>
+                        <li><strong>ESPECIALIDAD:</strong> Estrategia politica y Liderazgo militar </li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+
+
+        <div id="info-hansen" class="ficha-personaje">
+            <div class="ficha-layout">
+                <img src="../imagenes2/Hansen.png" class="img-personaje">
+                <div class="texto-personaje">
+
+                    <span class="categoria">EXPEDIENTE: SEÑOR DE LA GUERRA</span>
+                    <h2>KURT HANSEN</h2>
+                    <p>Hansen es el líder no oficial de Dogtown y el comandante de BARGHEST. 
+                        Su experiencia militar no significa que simplemente actúe con violencia, ya que el agudo intelecto y la destreza estratégica de Hansen lo convierten en un rival formidable para sus enemigos.
+                         Para algunos, Hansen es simplemente un gángster o un terrorista, mientras que otros lo ven como un líder carismático capaz de crear un paraíso a salvo de la influencia corporativa y policial.</p>
+
+                    <ul class="stats">
+                        <li><strong>EDAD:</strong> 40-50 años</li>
+                        <li><strong>NACIONALIDAD:</strong> Estadounidense</li>
+                        <li><strong>UBICACIÓN:</strong> Dogtown </li>
+                        <li><strong>AFICIONALIDAD:</strong> Barghest </li>
+                        <li><strong>ESPECIALIDAD:</strong> Operaciones militares</li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+
+
+        <div id="info-adam" class="ficha-personaje">
+            <div class="ficha-layout">
+                <img src="../imagenes2/Adam.png" class="img-personaje">
+                <div class="texto-personaje">
+
+                    <span class="categoria">EXPEDIENTE: CYBORG DE COMBATE</span>
+                    <h2>ADAM SMASHER</h2>
+                    <p>Adán Smasher es un full borg mercenario empleado por Arasaka quien se hizo famoso solo y rival de Morgan Mano Negra. 
+                        Por 2077, había ascendido al puesto de jefe de seguridad dentro de Arasaka y guardaespaldas personal de Yorinobu Arasaka.</p>
+                    <p>Smasher es un cyborg imponente, al que le queda poca humanidad por ver, aunque nunca tuvo mucha. 
+                        Después de quedar reducido a papilla por la explosión de un cohete, Arasaka le ofreció una opción —desconectarse o convertirse en un cyborg de conversión de cuerpo completo. 
+                        Con pocas o ninguna opción y una falta de cuidado por su lado humano, aceptó y se convirtió más en máquina que en hombre.</p>
+
+                    <ul class="stats">
+                        <li><strong>EDAD:</strong> Desconocida</li>
+                        <li><strong>NACIONALIDAD:</strong> Estadounidense</li>
+                        <li><strong>UBICACIÓN:</strong> Arasaka tower </li>
+                        <li><strong>AFICIONALIDAD:</strong> Arasaka </li>
+                        <li><strong>ESPECIALIDAD:</strong> Combate pesado</li>
+                        <li><strong>ESTADO:</strong> Casi completamente cibernetico</li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+
+
+        <div id="info-david" class="ficha-personaje">
+            <div class="ficha-layout">
+                <img src="../imagenes2/David.png" class="img-personaje">
+                <div class="texto-personaje">
+
+                    <span class="categoria">EXPEDIENTE: MERCENARIO/NETRUNNER DE ALTO RIESGO</span>
+                    <h2>DAVID MARTINEZ</h2>
+                    <p>Joven mercenario de Night City que ascendió en el mundo criminal tras instalarse un Sandevistan militar. Su alta tolerancia al ciberware le permitió superar límites humanos, 
+                        convirtiéndose en pieza clave de una tripulación edgerunner.
+                        Conforme aumentó sus implantes, comenzó a acercarse peligrosamente a la cyberpsicosis,
+                        sacrificando su estabilidad física y mental por poder, protección y supervivencia.</p>
+
+                    <ul class="stats">
+                        <li><strong>EDAD:</strong> 17-18 años</li>
+                        <li><strong>NACIONALIDAD:</strong> Estadounidense (con origen latino)</li>
+                        <li><strong>UBICACIÓN:</strong> Santo domingo </li>
+                        <li><strong>AFICIONALIDAD:</strong> Tripulacion de maine </li>
+                        <li><strong>ESPECIALIDAD:</strong> Cyberware pesado </li>
+                        <li><strong>ESTADO:</strong> Fallecido </li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+
+
+        <div id="info-lucy" class="ficha-personaje">
+            <div class="ficha-layout">
+                <img src="../imagenes2/Lucy.png" class="img-personaje">
+                <div class="texto-personaje">
+
+                    <span class="categoria">EXPEDIENTE: NETRUNNER</span>
+                    <h2>LUCYNA KUSHINADA</h2>
+                    <p>Lucy es una netrunner misteriosa de Night City. Es bastante introvertida y no le gusta hablar mucho sobre su pasado. 
+                        Aunque parece despreocupada, no dudará en matar a una persona en un abrir y cerrar de ojos si la molestan. Ella también considera a Night City 
+                        (Y al mundo en sí) una prisión y sueña con dejarla algún día para irse a la Luna.</p>
+
+                    <ul class="stats">
+                        <li><strong>EDAD:</strong> 20-21 años</li>
+                        <li><strong>NACIONALIDAD:</strong> Japonesa-Polaca</li>
+                        <li><strong>UBICACIÓN:</strong> Night City</li>
+                        <li><strong>AFICIONALIDAD:</strong> Tripulacion de maine </li>
+                        <li><strong>ESPECIALIDAD:</strong> Netrunning y Infiltracion </li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+
+
+        <div id="info-rebecca" class="ficha-personaje">
+            <div class="ficha-layout">
+                <img src="../imagenes2/Rebecca.png" class="img-personaje">
+                <div class="texto-personaje">
+
+                    <span class="categoria">EXPEDIENTE: NETRUNNER</span>
+                    <h2>REBECCA</h2>
+                    <p>Rebecca es una joven de lengua muy afilada y tiende a ser extrema e impredecible. A diferencia de la mayoría de los personajes Rebecca no presenta problemas en expresarse y no tiende
+                         a reservarse sus opiniones sino no lo siente necesario.
+                         A menudo se la muestra haciendo todo lo posible en las peleas, a veces incluso riendo como una maníaca. Sin embargo, Rebecca es leal y hace todo lo posible por el equipo de Maine, 
+                         incluido el apoyo al recién llegado David Martínez donde ella pueda.</p>
+
+                    <ul class="stats">
+                        <li><strong>EDAD:</strong> 20 años</li>
+                        <li><strong>NACIONALIDAD:</strong> Estadounidense </li>
+                        <li><strong>UBICACIÓN:</strong> Night City</li>
+                        <li><strong>AFICIONALIDAD:</strong> Tripulacion de maine </li>
+                        <li><strong>ESPECIALIDAD:</strong> Armas pesadas</li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+
+
+        <div id="info-maine" class="ficha-personaje">
+            <div class="ficha-layout">
+                <img src="../imagenes2/Maine.png" class="img-personaje">
+                <div class="texto-personaje">
+
+                    <span class="categoria">EXPEDIENTE: EDGERUNNER VETERANO</span>
+                    <h2>MAINE</h2>
+                    <p>Maine no tiene reparos cuando se trata de hacer su trabajo, sin embargo, procura mantener un perfil bajo cuando se requiere. Además, valora mucho más a sus compañeros y sus 
+                        vínculos por sobre la misión, esto incluso con aquellas personas que se llevan bien fuera de su equipo, como es el caso de Gloria Martínez y Falco.
+                        La filosofía de Maine era "Si te hace fuerte, tómalo" lo que incluía personas e implantes.
+                        Debido a su constante búsqueda por usar cyberware, desarrollo ciberpsicosis.</p>
+
+                    <ul class="stats">
+                        <li><strong>EDAD:</strong> 30-40 años</li>
+                        <li><strong>NACIONALIDAD:</strong> Estadounidense </li>
+                        <li><strong>UBICACIÓN:</strong> Night City</li>
+                        <li><strong>AFICIONALIDAD:</strong> Lider de tripulacion </li>
+                        <li><strong>ESPECIALIDAD:</strong> Cyberware pesado </li>
+                        <li><strong>ESTADO:</strong> Fallecido (Cyberpsicosis)</li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+
+
+        <div id="info-faraday" class="ficha-personaje">
+            <div class="ficha-layout">
+                <img src="../imagenes2/Faraday.png" class="img-personaje">
+                <div class="texto-personaje">
+
+                    <span class="categoria">EXPEDIENTE: FIXER CORPORATIVO</span>
+                    <h2>FARADAY</h2>
+                    <p>Faraday era un arreglador despiadado que trabajaba para Militech. Estuvo establecido en Santo Domingo y, a menudo, contrataba a Maine y su equipo para realizar trabajos 
+                        que generalmente los involucran realizando espionaje corporativo contra Arasaka.</p>
+
+                    <ul class="stats">
+                        <li><strong>EDAD:</strong> 50 años</li>
+                        <li><strong>NACIONALIDAD:</strong> Estadounidense </li>
+                        <li><strong>UBICACIÓN:</strong> Night City</li>
+                        <li><strong>AFICIONALIDAD:</strong> Arasaka</li>
+                        <li><strong>ESPECIALIDAD:</strong> Inteligencia, contratos y manipulacion </li>
+                        <li><strong>ESTADO:</strong> Fallecido</li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+    </div>
+</section>
+
+
+
+<footer class="footer">
+
+<div class="redes">
+<a href="https://www.instagram.com/cyberpunkgame/" target="_blank">Instagram</a>
+<a href="https://www.tiktok.com/@cdprojektred" target="_blank">TikTok</a>
+<a href="https://x.com/cyberpunkgame" target="_blank">Twitter</a>
+<a href="https://www.youtube.com/user/CyberPunkGame" target="_blank">YouTube</a>
+<a href="https://www.twitch.tv/cdprojektred" target="_blank">Twitch</a>
+<a href="https://discord.com/invite/cyberpunkgame" target="_blank">Discord</a>
+</div>
+
+<div class="footer-logos">
+    <img class="logo-nvidia" src="../Imagenes/nvidia.png" alt="NVIDIA">
+    <img class="logo-amd" src="../Imagenes/amd.jpg" alt="AMD">
+    <img class="logo-mature" src="../Imagenes/mature17.jpg" alt="Mature 17+">
+</div>
+
+<div class="footer-logo-empresa">
+<img src="../Imagenes/cdprojekt.png" alt="CD Projekt Red">
+</div>
+
+<div class="footer-texto">
+<p class="frase">"Bienvenido/a a Night City"</p>
+<p>© 2026 Cyberpunk2077 FanPage</p>
+<p>Creado por Alexis Niño Galaviz</p>
+</div>
+
+</footer>
+
+
+
+<script src="../JAVA/Personajes.js"></script>
+</body>
+</html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cyberpunk2077</title>
+    <link rel="stylesheet" href="../CSS/estilos_index.css" />
+    <link rel="icon" type="favicon" href="../imagenes/faviconn.ico"/>
+</head>
+
+
+
+<div id="notificacion-cyber" class="notificacion-cyber">
+    <div class="terminal-header">SISTEMA OPERATIVO NC</div>
+    <div id="mensaje-texto" class="mensaje-texto"></div>
+</div>
+
+
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <ul class="menu-horizontal">
+            <li><a href="index.html">Index</a></li>
+
+            <li>
+                <a href="#">Juegos</a>
+                <ul class="menu-vertical">
+                    <li><a href="Cyberpunk2077.html">Cyberpunk 2077</a></li>
+                    <li><a href="PhantomLiberty.html">Phantom Liberty</a></li>
+                </ul>
+            </li>
+
+            <li><a href="Personajes.html">Personajes</a></li>
+
+            <li>
+                <a href="Mapa.html">Mapa</a>
+                <ul class="menu-vertical">
+                </ul>
+            </li>
+
+            <li>
+                <a href="#">Jugabilidad</a>
+                <ul class="menu-vertical">
+                    <li><a href="Cyberware.html">Cyberware</a></li>
+                    <li><a href="Armas.html">Armas</a></li>
+                    <li><a href="Autos.html">Autos</a></li>
+                </ul>
+            </li>
+
+            <li>
+                <a href="#">Anime</a>
+                <ul class="menu-vertical">
+                    <li><a href="Edgerunners.html">Edgerunners</a></li>
+                    <li><a href="Edgerunners2.html">Edgerunners 2</a></li>
+                </ul>
+            </li>
+
+            <li>
+                <a href="#">Contenido</a>
+                <ul class="menu-vertical">
+                    <li><a href="Mercancia.html">Mercancia</a></li>
+                    <li><a href="Musica.html">Musica</a></li>
+                    <li><a href="Galeria.html">Galeria</a></li>
+                    <li><a href="Noticias.html">Noticias</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+    <section>
+    <div class="contenedor">
+        <img src="../imagenes/Cyberpunk_2077.png" alt="Cyberpunkletra">
+        <h1 class="color-text">Bienvedido al Futuro</h1>
+        <p>Cyberpunk 2077 es, sin duda, uno de los RPG en primera persona más importantes de su género.
+            Su inmersión, construida a través de una ambientación futurista repleta de luces de neón y una densidad de NPC abrumadora,
+            ofrece una experiencia única gracias a su perspectiva de cámara.
+            Sin embargo, el título no es perfecto y, como todo mundo abierto, incluye una mecánica de viaje rápido que resulta ser la menos
+            utilizada en la obra de CD Projekt RED.</p>
+        <a href="https://www.cyberpunk.net/mx/es/buy" class="boton">Comprar</a>
+    </div>
+    
+    <div class="imageninicio">
+        <img src="../imagenes/cyberimg.png" alt="Cyberpunkfondo" onclick="toggleMusic()">
+    </div>
+
+        <audio id="music" loop>
+            <source src="../Audio/V(MP3_160K).mp3" type="audio/mp3">
+        </audio>
+
+    </section>
+
+    <div class="separador"></div>
+
+    <br>
+    <br>
+
+    <section>
+        <div class="contenedor2">
+            <h1>¡Te damos la bienvenida!</h1>
+            <p>Sumérgete en el universo de Cyberpunk: desde la historia original de Cyberpunk 2077 y su fascinante expansión de suspense y espionaje,
+                Phantom Liberty, al premiado anime Cyberpunk: Edgerunners. Hay infinidad de historias por descubrir en la letal megalópolis de Night City.</p>
+
+               <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/9arI4ZE6s90?rel=0&enablejsapi=1" title="Cyberpunk 2077 Trailer"
+                frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+
+    <hr class="linea">
+        
+
+    <section>
+        <div class="seccion-enlaces">
+            <div class="fila-imagenes">
+                <a href="Cyberpunk2077.html" class="enlace-img">
+                    <img src="../imagenes/Cyberpunk2077inicioi.png" alt="Cyberpunk 2077 Game">
+                    <span>Cyberpunk 2077</span>
+                </a>
+                <a href="PhantomLiberty.html" class="enlace-img">
+                    <img src="../imagenes/PhantomLibertyinicio.png" alt="Phantom Liberty DLC">
+                    <span>Phantom Liberty</span>
+                </a>
+            </div>
+
+    <hr class="linea2">
+            
+            <div class="fila-imagenes">
+                <a href="Edgerunners.html" class="enlace-img">
+                    <img src="../imagenes/EdgerunnersIinicio.png" alt="Edgerunners Series">
+                    <span>Edgerunners</span>
+                </a>
+                <a href="Edgerunners2.html" class="enlace-img">
+                    <img src="../imagenes/EdgerunnersIIinicio.png" alt="Edgerunners 2">
+                    <span>Edgerunners II</span>
+                </a>
+            </div>
+        </div>
+</section>
+
+
+<section class="formulario">
+    <h3 class="titulo-quejas">¡Resgistrate para ser parte de este proyecto!</h3>
+    <p>Ingresa los siguientes datos:</p>
+    
+    <form id="formulario-registro" onsubmit="enviarQueja(event)">
+        <div class="buzon">
+            <label for="queja-nick">CORREO ELECTRONICO</label>
+            <input type="email" id="queja-nick" placeholder="Tu correo electronico" required>
+
+            <label for="queja-pass">CONTRASEÑA</label>
+            <input type="password" id="queja-pass" placeholder="Contraseña" required>
+
+            <label for="queja-tel">TELEFONO</label>
+            <input type="tel" id="queja-tel" placeholder="Numero de telefono" required>
+            
+            <label for="queja-msg">COMENTARIOS</label>
+            <textarea id="queja-msg" placeholder="Deja tu comentario aqui (Opcional)"></textarea>
+            
+            <button type="submit">Registrarme</button>
+        </div>
+    </form>
+</section>
+
+
+
+
+<footer class="footer">
+
+<div class="redes">
+<a href="https://www.instagram.com/cyberpunkgame/" target="_blank">Instagram</a>
+<a href="https://www.tiktok.com/@cdprojektred" target="_blank">TikTok</a>
+<a href="https://x.com/cyberpunkgame" target="_blank">Twitter</a>
+<a href="https://www.youtube.com/user/CyberPunkGame" target="_blank">YouTube</a>
+<a href="https://www.twitch.tv/cdprojektred" target="_blank">Twitch</a>
+<a href="https://discord.com/invite/cyberpunkgame" target="_blank">Discord</a>
+</div>
+
+<div class="footer-logos">
+    <img class="logo-nvidia" src="../Imagenes/nvidia.png" alt="NVIDIA">
+    <img class="logo-amd" src="../Imagenes/amd.jpg" alt="AMD">
+    <img class="logo-mature" src="../Imagenes/mature17.jpg" alt="Mature 17+">
+</div>
+
+<div class="footer-logo-empresa">
+<img src="../Imagenes/cdprojekt.png" alt="CD Projekt Red">
+</div>
+
+<div class="footer-texto">
+<p class="frase">"Bienvenido/a a Night City"</p>
+<p>© 2026 Cyberpunk2077 FanPage</p>
+</div>
+
+<div class="footer-status">
+        <p>SYSTEM STATUS: <span style="color: #fff130;">ONLINE</span></p>
+        <p>USER_AUTH: Alexis_Niñ0_G4laviz</p>
+        <p>LOCATION: Night City</p>
+</div>
+</footer>
+
+
+
+<script src="../JAVA/Index.js"></script>
+
+</body>
+</html>

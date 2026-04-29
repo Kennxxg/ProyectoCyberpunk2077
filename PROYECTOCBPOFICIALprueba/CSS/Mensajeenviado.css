@@ -1,0 +1,54 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(circle at center, #2b0505 0%, #000000 85%);
+    background-attachment: fixed;
+    overflow: hidden;
+}
+
+
+.mensaje-exito {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: 'Orbitron', sans-serif;
+    color: #fff130;
+    position: relative;
+    z-index: 2;
+}
+
+.mensaje-exito h1 {
+    font-size: 3rem;
+    letter-spacing: 5px;
+    margin-bottom: 10px;
+   
+}
+
+.mensaje-exito p {
+    font-family: 'Electrolize', sans-serif;
+    color: #00D9FF;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+.boton-volver {
+    padding: 12px 30px;
+    border: 2px solid #fff130;
+    color: #fff130;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    
+}
+
+.boton-volver:hover {
+    background: #fff130;
+    color: #000;
+    box-shadow: 0 0 20px rgba(255, 241, 48, 0.6);
+    transform: scale(1.05);
+}
